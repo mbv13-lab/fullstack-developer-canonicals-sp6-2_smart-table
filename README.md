@@ -1,1 +1,1 @@
-# sp6-2_smart-table_starter
+# fullstack-developer-canonicals
