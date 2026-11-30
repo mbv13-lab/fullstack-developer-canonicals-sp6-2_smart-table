@@ -1,4 +1,3 @@
-
 // @todo: #4.3 — настроить компаратор
 
 export function initFiltering(elements) {
@@ -12,10 +11,15 @@ export function initFiltering(elements) {
             }))
         })
     }
-
     const applyFiltering = (query, state, action) => {
-        // код с обработкой очистки поля
-
+    // Код с обработкой очистки поля
+    if (action && action.name === 'clear') {
+        const input = action.parentElement.querySelector('input');
+        if (input) {
+            input.value = '';
+            state[action.dataset.field] = '';
+        }
+    }
 
         // @todo: #4.5 — отфильтровать данные, используя компаратор
         const filter = {};
